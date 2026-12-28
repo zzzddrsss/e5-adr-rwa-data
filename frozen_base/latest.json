@@ -1,0 +1,13 @@
+{
+ "baseline_day": "2026-12-28",
+ "basis_id": "e5-adr-rwa-2026-12-28-v1",
+ "created_at": "2026-12-28T08:09:48Z",
+ "engine": "E5",
+ "engine_version": "E5_ADR_RWA_V1",
+ "file": "e5_frozen_basis_v1.json",
+ "file_sha256": "0dad6231f6a5968d99f30cd832012a0e36d54209ebd111228215eaf5b049e711",
+ "manifest_sha256": "1d4cd6e79fe2f447344d727ef9746957e6725c22fcc8aa05126a049e2a940644",
+ "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
+ "schema": "e5_adr_rwa_frozen_basis_pointer_v1",
+ "version": "v1"
+}

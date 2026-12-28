@@ -1,0 +1,402 @@
+{
+ "accepted": false,
+ "base_seed": {
+  "base_bytes": 7659,
+  "base_file": "e5_base_state.npz",
+  "base_manifest_sha256": "e504f2f7eaab0e92d7270577bdeb16884a8e98896b53f8fb50bdb1a65d293a57",
+  "base_sha256": "fddb512159a1679d45933c3da9de87bef39f32d9eb12311747c0196f5dcf3ccb",
+  "built_at": "2026-12-28T08:08:04Z",
+  "coverage": {
+   "AAPL": {
+    "contract": "AAPL_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "COIN": {
+    "contract": "COIN_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "GOOGL": {
+    "contract": "GOOGL_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "MSFT": {
+    "contract": "MSFT_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 237,
+    "first_bar_utc": "2026-01-29T11:00:00Z",
+    "first_close_date": "2026-01-29",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 7990,
+    "n_close_dates": 237,
+    "pages": 8,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "MU": {
+    "contract": "MU_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 231,
+    "first_bar_utc": "2026-02-06T10:00:00Z",
+    "first_close_date": "2026-02-06",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 7799,
+    "n_close_dates": 231,
+    "pages": 8,
+    "price_scale": {
+     "breaks": [
+      {
+       "date": "2026-06-24",
+       "ratio": 1.1449238095238097,
+       "ret": 0.14492380952380968
+      }
+     ],
+     "breaks_after": 0,
+     "changed": true,
+     "policy": "rebase"
+    }
+   },
+   "NVDA": {
+    "contract": "NVDA_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [
+      {
+       "date": "2026-11-23",
+       "ratio": 1.1772992108562579,
+       "ret": 0.17729921085625788
+      }
+     ],
+     "breaks_after": 0,
+     "changed": true,
+     "policy": "rebase"
+    }
+   },
+   "QQQ": {
+    "contract": "QQQ_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "SKHY": {
+    "contract": "SKHY_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 126,
+    "first_bar_utc": "2026-07-03T05:00:00Z",
+    "first_close_date": "2026-07-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 4276,
+    "n_close_dates": 126,
+    "pages": 5,
+    "price_scale": {
+     "breaks": [
+      {
+       "date": "2026-07-28",
+       "ratio": 0.8853789947597608,
+       "ret": -0.11462100524023922
+      }
+     ],
+     "breaks_after": 0,
+     "changed": true,
+     "policy": "rebase"
+    }
+   },
+   "SPY": {
+    "contract": "SPY_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "TSLA": {
+    "contract": "TSLA_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 82,
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "first_close_date": "2026-09-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 2787,
+    "n_close_dates": 82,
+    "pages": 3,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   },
+   "TSM": {
+    "contract": "TSM_USDT",
+    "coverage_ratio": 1.0,
+    "expected_close_dates": 214,
+    "first_bar_utc": "2026-03-03T04:00:00Z",
+    "first_close_date": "2026-03-03",
+    "last_bar_end_utc": "2026-12-28T09:00:00Z",
+    "last_bar_utc": "2026-12-28T08:00:00Z",
+    "last_close_date": "2026-12-25",
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "n_1h_bars": 7205,
+    "n_close_dates": 214,
+    "pages": 8,
+    "price_scale": {
+     "breaks": [],
+     "breaks_after": 0,
+     "changed": false,
+     "policy": "rebase"
+    }
+   }
+  },
+  "coverage_summary": {
+   "date_max": "2026-12-25",
+   "date_min": "2026-01-29",
+   "first_bar_min_utc": "2026-01-29T11:00:00Z",
+   "last_bar_max_utc": "2026-12-28T08:00:00Z",
+   "max_coverage_ratio": 1.0,
+   "min_coverage_ratio": 1.0,
+   "n_dates": 237,
+   "symbols_ready": 11,
+   "symbols_total": 11
+  },
+  "date_max": "2026-12-25",
+  "date_min": "2026-01-29",
+  "n_dates": 237,
+  "split_repairs": [
+   {
+    "date": "2026-06-24",
+    "ratio": 1.1449238095238097,
+    "ret": 0.14492380952380968,
+    "stage": "base_build",
+    "symbol": "MU"
+   },
+   {
+    "date": "2026-11-23",
+    "ratio": 1.1772992108562579,
+    "ret": 0.17729921085625788,
+    "stage": "base_build",
+    "symbol": "NVDA"
+   },
+   {
+    "date": "2026-07-28",
+    "ratio": 0.8853789947597608,
+    "ret": -0.11462100524023922,
+    "stage": "base_build",
+    "symbol": "SKHY"
+   }
+  ]
+ },
+ "baseline_day": "2026-12-28",
+ "basis_id": "e5-adr-rwa-2026-12-28-v1",
+ "created_at": "2026-12-28T08:09:48Z",
+ "development_exposed": true,
+ "effective": {
+  "as_of_min": "2026-12-28",
+  "rule": "as_of >= baseline_day 起持续沿用冻结规则做 24h 每日增量（不设到期日，不按纽约工作日限制，stale 判定按 24h 日历日）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
+ },
+ "engine": "E5",
+ "engine_version": "E5_ADR_RWA_V1",
+ "evidence": {
+  "accepted": false,
+  "development_exposed": true,
+  "note": "E5 开发期暴露研究口径；不宣称统计显著、不自动下单",
+  "research_only": true,
+  "shadow_confirmed": false
+ },
+ "manifest_sha256": "1d4cd6e79fe2f447344d727ef9746957e6725c22fcc8aa05126a049e2a940644",
+ "research_only": true,
+ "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
+ "rules": {
+  "close": "纽约 15:00–16:00 ET 已完成 1H bar 的收盘价",
+  "cost_bp_leg": 20.0,
+  "cost_bp_pair": 40.0,
+  "exit_policy": {
+   "avoid_defaults": [
+    "bp_300_150",
+    "trail_bp_300_200",
+    "long_hold_24d"
+   ],
+   "default_hold_days": 5,
+   "gate": {
+    "affects_ledger": false,
+    "conflict_margin_pp": 5.0,
+    "hard_veto": false,
+    "soft_only": true
+   },
+   "hold_days_range": [
+    4,
+    5
+   ],
+   "max_hold_days_default": 5,
+   "max_loss_basis": "net_including_round_trip_cost",
+   "max_loss_fill": "intrabar_stop_or_gap_open_adverse_first",
+   "max_loss_pct": 5.0,
+   "max_loss_scope": "per_leg",
+   "mode": "fixed_hold",
+   "movetp_bp": {
+    "activate_bp": 500.0,
+    "initial_stop_bp": 350.0,
+    "lock_profit": true,
+    "trail_bp": 200.0
+   },
+   "provenance": {
+    "accepted": false,
+    "development_exposed": true,
+    "evidence_class": "development_exposed",
+    "research_only": true,
+    "shadow_confirmed": false,
+    "source": "docs/机会捕获口径研究_20261225.html"
+   },
+   "wide_barrier_bp": {
+    "horizon_days": 5,
+    "stop_loss_bp": 500.0,
+    "take_profit_bp": 500.0
+   }
+  },
+  "gate_conflict_margin": 0.05,
+  "hold_days": 5,
+  "long_q": 3,
+  "lookback_days": 5,
+  "min_universe": 10,
+  "overlapping": false,
+  "pool": [
+   "MU",
+   "QQQ",
+   "NVDA",
+   "SPY",
+   "TSLA",
+   "GOOGL",
+   "AAPL",
+   "MSFT",
+   "COIN",
+   "TSM",
+   "SKHY"
+  ],
+  "short_q": 3
+ },
+ "schema": "e5_adr_rwa_frozen_basis_v1",
+ "shadow_confirmed": false,
+ "symbols": [
+  "MU",
+  "QQQ",
+  "NVDA",
+  "SPY",
+  "TSLA",
+  "GOOGL",
+  "AAPL",
+  "MSFT",
+  "COIN",
+  "TSM",
+  "SKHY"
+ ],
+ "version": "v1"
+}

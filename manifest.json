@@ -1,0 +1,50 @@
+{
+ "schema": "e5_adr_rwa_data_manifest_v1",
+ "engine": "E5",
+ "engine_version": "E5_ADR_RWA_V1",
+ "latest": "2026-12-28",
+ "updated_at": "2026-12-28T08:12:00Z",
+ "retention": "permanent",
+ "archive_repo": "zzzddrsss/json-data",
+ "archive_prefix": "e5-adr-rwa-data",
+ "days": [
+  {
+   "as_of": "2026-12-28",
+   "schema": "e5_adr_rwa_daily_v1",
+   "market_date": "2026-12-25",
+   "data_cutoff": "2026-12-28T08:00:00Z",
+   "next_update_at": "2026-12-28T21:30:00Z",
+   "engine": "E5",
+   "engine_version": "E5_ADR_RWA_V1",
+   "file": "daily/20261228.json",
+   "bytes": 13187,
+   "sha256": "3d08f7921a7953240f24e9fa8ddabf3a918a3eb4d9ef87130825e0d5ccdf3dff",
+   "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
+   "frozen_basis": {
+    "version": "v1",
+    "basis_id": "e5-adr-rwa-2026-12-28-v1",
+    "manifest_sha256": "1d4cd6e79fe2f447344d727ef9746957e6725c22fcc8aa05126a049e2a940644",
+    "manifest_file_sha256": "0dad6231f6a5968d99f30cd832012a0e36d54209ebd111228215eaf5b049e711",
+    "baseline_day": "2026-12-28",
+    "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd"
+   },
+   "base_manifest_sha256": "883a910bcd5362569476242fee605ab6049ded2e33e58df57fbe5a7896f39328",
+   "progress": {
+    "completed": 0,
+    "total_completed": 0,
+    "target": 30,
+    "cum_net_bp": 0.0,
+    "avg_net_bp": null,
+    "win_share": null,
+    "validation_complete": false,
+    "accepted": false
+   },
+   "published_at": "2026-12-28T08:12:00Z"
+  }
+ ],
+ "flags": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false
+ }
+}
