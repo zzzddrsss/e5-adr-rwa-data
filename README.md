@@ -15,7 +15,7 @@ E5（ADR+RWA，固定 11 标的截面反转 3 多 3 空、持有 5 个纽约收�
 
 ## 更新与消费
 
-- 日更：每日 UTC 21:30（纽约 16:00 收盘后）跑一次，24 小时每天更新，不按纽约工作日限制；
+- 日更：每日 UTC 01:00（北京时间 09:00，纽约已收盘）跑一次，24 小时每天更新，不按纽约工作日限制；
   stale 判定按 24h 日历日（`as_of` 距当前 UTC 日期 > 1 天即 stale）。
 - 端上读取顺序：本机产物根 → `raw.githubusercontent.com` → `cdn.jsdelivr.net`
   → `gcore.jsdelivr.net` → 本地缓存回退（实现见 `webui/core/e5_rwa_client.py`）。
