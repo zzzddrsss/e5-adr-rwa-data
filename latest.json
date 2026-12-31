@@ -2,13 +2,13 @@
  "schema": "e5_adr_rwa_pointer_v1",
  "engine": "E5",
  "engine_version": "E5_ADR_RWA_V1",
- "as_of": "2026-12-30",
- "market_date": "2026-12-29",
- "data_cutoff": "2026-12-30T07:00:00Z",
- "next_update_at": "2026-12-31T01:00:00Z",
- "file": "daily/20261230.json",
- "bytes": 13480,
- "sha256": "0e297cc2286542a6c4929e23dae5362d1ebfda7cfddcd60ef3a3489e7b643437",
+ "as_of": "2026-12-31",
+ "market_date": "2026-12-30",
+ "data_cutoff": "2026-12-31T07:00:00Z",
+ "next_update_at": "2027-01-01T01:00:00Z",
+ "file": "daily/20261231.json",
+ "bytes": 13774,
+ "sha256": "abab9b29e11ce1e1e7dea0d94a3738bbeb31263ca63ef0ff2e8e4b2f19479809",
  "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
  "frozen_basis": {
   "version": "v1",
@@ -18,7 +18,7 @@
   "baseline_day": "2026-12-28",
   "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd"
  },
- "base_manifest_sha256": "a82a0fe3565da22e9273e113fe2c79c68e6b3e17883d97471b2e6388555f8c83",
+ "base_manifest_sha256": "9e9bc68f8da7020833989dede1a4118d4c64d94c36335a96136755e09d12eccb",
  "progress": {
   "completed": 0,
   "total_completed": 0,
@@ -44,7 +44,7 @@
   "TSM",
   "SKHY"
  ],
- "generated_at": "2026-12-30T07:26:55.932624+00:00",
+ "generated_at": "2026-12-31T07:30:28.451488+00:00",
  "flags": {
   "development_exposed": true,
   "research_only": true,
