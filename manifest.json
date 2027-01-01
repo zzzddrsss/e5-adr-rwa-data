@@ -144,7 +144,9 @@
     "validation_complete": false,
     "accepted": false
    },
-   "published_at": "2026-12-31T07:30:28Z"
+   "published_at": "2026-12-31T07:30:28Z",
+   "archived": true,
+   "archive_path": "e5-adr-rwa-data/daily/20261231.json"
   },
   {
    "as_of": "2027-01-01",
