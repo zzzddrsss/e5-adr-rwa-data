@@ -4,11 +4,11 @@
  "engine_version": "E5_ADR_RWA_V1",
  "as_of": "2027-01-02",
  "market_date": "2027-01-01",
- "data_cutoff": "2027-01-02T03:00:00Z",
+ "data_cutoff": "2027-01-02T07:00:00Z",
  "next_update_at": "2027-01-03T01:00:00Z",
  "file": "daily/20270102.json",
- "bytes": 15749,
- "sha256": "135886b01900af87b9e6d2592e9c18c37f777964c45f9115d3e22edd2354c67f",
+ "bytes": 16039,
+ "sha256": "d752302afb858135f597386f1f0d54dc46a667c2e354cbad81913a64cd337eb0",
  "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
  "frozen_basis": {
   "version": "v1",
@@ -18,7 +18,7 @@
   "baseline_day": "2026-12-28",
   "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd"
  },
- "base_manifest_sha256": "ed386aa0ae5d8fd401efefee27e8cc531c3996d23083477fef2ad0491ee5ca8b",
+ "base_manifest_sha256": "49b2efa1b6ca3e0639ef93df87eb2aba9b4a4885686c3a54354dbecbd90e3666",
  "progress": {
   "completed": 1,
   "total_completed": 1,
@@ -44,7 +44,7 @@
   "TSM",
   "SKHY"
  ],
- "generated_at": "2027-01-02T03:47:55.706555+00:00",
+ "generated_at": "2027-01-02T07:18:41.317221+00:00",
  "flags": {
   "development_exposed": true,
   "research_only": true,
