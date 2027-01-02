@@ -179,7 +179,9 @@
     "validation_complete": false,
     "accepted": false
    },
-   "published_at": "2027-01-01T07:45:04Z"
+   "published_at": "2027-01-01T07:45:04Z",
+   "archived": true,
+   "archive_path": "e5-adr-rwa-data/daily/20270101.json"
   },
   {
    "as_of": "2027-01-02",
